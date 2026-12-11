@@ -1,0 +1,15 @@
+{
+  "name": "phonebridge-relay-server",
+  "version": "1.0.0",
+  "description": "High-speed binary WebSocket relay and STUN/TURN WebRTC signaling server for PhoneBridge.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
